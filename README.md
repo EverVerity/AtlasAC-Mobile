@@ -24,14 +24,13 @@ AtlasAC-Mobile inspects installed packages, local mod archives, launcher directo
 
 ## Interface
 
-### Scan Overview
-![AtlasAC-Mobile Scan Overview](assets/scan_result.png)
-
-### Audit Reports
-![AtlasAC-Mobile Reports](assets/reports.png)
-
-### Allowlist & Settings
-![AtlasAC-Mobile Settings](assets/settings.png)
+<p align="center">
+  <img src="assets/scan_result.png" alt="Scan Overview" width="250" />
+  &nbsp;&nbsp;
+  <img src="assets/reports.png" alt="Audit Reports" width="250" />
+  &nbsp;&nbsp;
+  <img src="assets/settings.png" alt="Allowlist & Settings" width="250" />
+</p>
 
 ---
 
