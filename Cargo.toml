@@ -1,0 +1,10 @@
+[package]
+name = "atlasac-mobile-verify"
+version = "4.7.0"
+edition = "2021"
+description = "Official SHA-256 release integrity verifier for AtlasAC Mobile."
+
+[profile.release]
+opt-level = 3
+lto = true
+strip = true
