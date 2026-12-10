@@ -1,71 +1,60 @@
-# AtlasAC Mobile
+# AtlasAC-Mobile
 
-On-device Android forensic inspection and anti-cheat signature analysis tool for Minecraft mobile environments.
+On-device Android anti-cheat and forensic signature analyzer for Minecraft mobile screenshare verification.
 
-Inspects local storage, launcher mod directories, `.jar`/`.zip` archives, and client artifacts directly on Android devices without sacrificing runtime responsiveness.
+AtlasAC-Mobile inspects installed packages, local mod archives, launcher directories, and device integrity indicators directly on Android with fast offline HTML/text report generation.
 
-> This repository hosts official technical documentation and prebuilt Android APK releases. Source code is maintained privately.
-
----
-
-## Important Notice
-
-AtlasAC Mobile requests local storage access to inspect installed launcher directories, mods, and archive payloads.
-
-- Play Protect or third-party mobile security scanners may display unknown-source warnings for sideloaded APKs.
-- All scanning runs strictly on-device with no external data transmission.
+> This repository hosts official documentation, the open-source Rust release integrity verifier, and prebuilt APK releases. Proprietary detection signatures and heuristics are maintained privately.
 
 ---
 
-## How It Works
+## Architecture Overview
 
-### Phase 1 — Storage & Launcher Discovery
-- Enumerates target Android storage paths, Minecraft mobile launcher directories, mod folders, and download locations.
-- Filters candidate archives and client payloads while skipping unrelated media and system directories to preserve scan speed.
+### On-Device Archive & Package Inspection
+- Scans Minecraft client directories, mod archives, and installed applications for known cheat signatures, tampered archives, and suspicious behavioral indicators.
+- Includes a built-in trusted allowlist to minimize false positives on legitimate community mods while maintaining deep content inspection on modified files.
 
-### Phase 2 — Archive & Signature Inspection
-- Inspects `.jar`, `.zip`, and client metadata descriptors directly on-device.
-- Evaluates multi-rule static signatures and heuristic patterns against known cheat clients, modified archives, and suspicious artifacts.
+### Launcher & Device Integrity Verification
+- Checks device privilege state, launcher traces, and local artifacts without modifying user files.
 
-### Phase 3 — Classification & Reporting
-- Categorizes findings by rule match, archive provenance, and file path.
-- Generates structured local session reports accessible from the in-app Reports view.
+### Offline Forensic Reporting
+- Generates self-contained HTML and plain-text audit reports locally for rapid review and sharing.
 
 ---
 
 ## Interface
 
-<table>
-  <tr>
-    <td align="center"><img src="assets/scan_result.png" width="260" alt="Scan Results"/><br/><sub>Inspection Results</sub></td>
-    <td align="center"><img src="assets/reports.png" width="260" alt="Reports"/><br/><sub>Session Reports</sub></td>
-    <td align="center"><img src="assets/settings.png" width="260" alt="Settings"/><br/><sub>Configuration</sub></td>
-  </tr>
-</table>
+### Scan Overview
+![AtlasAC-Mobile Scan Overview](assets/scan_result.png)
+
+### Audit Reports
+![AtlasAC-Mobile Reports](assets/reports.png)
+
+### Allowlist & Settings
+![AtlasAC-Mobile Settings](assets/settings.png)
 
 ---
 
 ## System Requirements
 
-- Android device (ARM64 / ARMv7).
-- Local storage access permission for scanning launcher and download directories.
-- Verified layout stability across portrait, landscape, and system font scaling up to `200%`.
+- Android 9.0+ (arm64-v8a / armeabi-v7a)
+- Storage access permission required for local mod and archive inspection
 
 ---
 
-## Security & Privacy
+## Download & SHA-256 Verification
 
-- **Offline On-Device Analysis:** No scan data or personal files leave the device.
-- **Read-Only Scanning:** Mod files and launcher directories are never altered.
-- **Lightweight Execution:** Engineered to maintain smooth UI responsiveness during full scans.
+Official APK releases are published under [GitHub Releases](https://github.com/EverVerity/AtlasAC-Mobile/releases).
 
----
-
-## Download
-
-Prebuilt Android packages (`AtlasAC-Mobil-4.7+.apk`) are published under [GitHub Releases](https://github.com/EverVerity/AtlasAC-Mobile/releases).
+| Platform | Package | SHA-256 |
+|---|---|---|
+| Android | `AtlasAC-Mobil-4.7+.apk` | `0e1c12fe4deb036404537297fd9cd25ebf12b60dc4489cfda0d6be3be5ca08f4` |
 
 ---
+
+## License & Notice
+
+Proprietary software. Unauthorized reverse engineering, decompilation, or development of bypass mechanisms against this tool is prohibited.
 
 ## Maintainer
 
