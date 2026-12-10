@@ -52,6 +52,18 @@ Official APK releases are published under [GitHub Releases](https://github.com/E
 
 ---
 
+## VirusTotal Verification
+
+Official APK release scan summary:
+
+| Package | Detection Ratio | Report |
+|---|---:|---|
+| `AtlasAC-Mobil-4.7+.apk` | **0 / 67** | [View VirusTotal Report](https://www.virustotal.com/gui/file/0e1c12fe4deb036404537297fd9cd25ebf12b60dc4489cfda0d6be3be5ca08f4) |
+
+- **Clean Across All 67 Engines:** Zero malicious or suspicious detections. All package and mod inspection runs offline on-device without transmitting user data.
+
+---
+
 ## License & Notice
 
 Proprietary software. Unauthorized reverse engineering, decompilation, or development of bypass mechanisms against this tool is prohibited.
